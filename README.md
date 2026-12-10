@@ -67,6 +67,7 @@ The working tree must be clean.
 
 ## Additional guides
 
+- Domain glossary: [`docs/glossary.md`](docs/glossary.md)
 - Database dump and restore: [`docs/operations/database-dump.md`](docs/operations/database-dump.md)
 - Docker cleanup and dev reset: [`docs/operations/docker-clean-reset.md`](docs/operations/docker-clean-reset.md)
 - Production startup simulation: [`docs/operations/production-simulation.md`](docs/operations/production-simulation.md)
